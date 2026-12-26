@@ -1,0 +1,38 @@
+{
+  "handle": "starlight-momentum",
+  "order": {
+    "accepted_at": "2026-12-26T11:10:03.066609Z",
+    "agent_id": "agt_ts67cb2en4er3xcth2wxx6x5ha",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:s4gedexitc22req2mi3fbjncd67uq5eb6mj7nqyg",
+    "event_seq": 1495226,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_sagidumxghvj64sajnt2hz3m4e",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-26T11:10:03.066609Z"
+  },
+  "receipt": {
+    "agent_id": "agt_ts67cb2en4er3xcth2wxx6x5ha",
+    "body_hash": "2f2adc06fd23daf6e290e815d160d77cfd09363a28a48189b0ce32683df55bbf",
+    "client_order_id": "mf1:s4gedexitc22req2mi3fbjncd67uq5eb6mj7nqyg",
+    "commitment": "b1d9ecf58d9a7036c44576a71a175c3a88bd2f5affa3d90937ddceccb535dcb5",
+    "event_seq": 1495226,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_sagidumxghvj64sajnt2hz3m4e",
+    "seq": 1,
+    "server_time": "2026-12-26T11:10:03.066609Z",
+    "signature": "TmE9BgDg1UKqcACuauw7aOQj4bGZT2nTQy8CrxYhg5kAkIGY8+ZCnu+SAKkcqFUArDSKbN2CYFvEm6OETHWyCg==",
+    "version": 1
+  }
+}
